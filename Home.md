@@ -13,3 +13,5 @@ https://api.mapbox.com/geocoding/v5/mapbox.places/Los%20Angeles.json?access_toke
 Darksky API : To get the weather information based on the latitude and longitude.
 
 https://api.darksky.net/forecast/<access_key>/37.8267,-122.4233
+
+![Weather-app](https://user-images.githubusercontent.com/47814502/74064285-f8309e00-49b7-11ea-86d1-332dc84dff6c.png)
